@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clase 1 - Educación IT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <?php
+    $campoEmail = $_POST["email"];
+    $campoClave = $_POST["clave"];
+
+    if ($campoEmail != "" && $campoClave != "") {
+        echo '<div class="alert alert-success" role="alert">Los datos se enviaron correctamente!</div>';
+    } else if ($campoEmail == "" && $campoClave == "") {
+        echo '<div class="alert alert-danger" role="alert">Complete los Campos del Formulario!</div>';
+    } else if ($campoEmail == "") {
+        echo '<div class="alert alert-danger" role="alert">Complete el Campo Email!</div>';
+    } else if ($campoClave == "") {
+        echo '<div class="alert alert-danger" role="alert">Complete el Campo Clave!</div>';
+    }
+    ?>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
+
+
+
+
+
