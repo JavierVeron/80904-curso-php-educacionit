@@ -85,6 +85,75 @@ echo "<p>Por tener <b>" .$compania ."</b>, tenes un descuento de <b>" .$descuent
 
 echo $mensaje; */
 
+// Bucles
+// While (es necesario definir una condición de corte)
+/* $cantidad = 5;
+
+while ($cantidad > 0) {
+    echo "<p>Estoy realizando el Curso de PHP #" .$cantidad ."</p>";
+    //$cantidad = $cantidad - 1;
+    $cantidad -= 1;
+} */
+
+// Este código entraría en loop (no corta nunca). Utilizar "break" para cortar el while
+/* $cantidad = 1;
+
+while ($cantidad > 0) { 
+    echo "<p>Estoy realizando el Curso de PHP #" .$cantidad ."</p>";
+    
+    if ($cantidad == 5) {
+        echo "<p>Detengo la ejecución del While!</p>";
+        break; // Cortar la ejecución del While
+    }
+
+    $cantidad += 1;
+} */
+
+// Este código entraría en loop (no corta nunca). Utilizar "continue" para continuar la siguiente interación el while
+/* $cantidad = 0;
+
+while ($cantidad >= 0) {
+    $cantidad += 1;
+
+    if ($cantidad == 3) {
+        echo "<p>Salta a la siguiente ejecución del While!</p>";
+        continue; // Salta a la siguiente iteración del While
+    }
+
+    echo "<p>Estoy realizando el Curso de PHP #" .$cantidad ."</p>";
+    
+    if ($cantidad == 5) {
+        echo "<p>Detengo la ejecución del While!</p>";
+        break; // Cortar la ejecución del While
+    }
+}
+
+echo "Fin del programa"; */
+
+// Do .. While (Similar al While pero se ejecuta al menos 1 vez)
+/* $contador = 10;
+
+do {
+    echo "<p>Se ejecuta al menos 1 vez... </p>";
+} while ($contador < 10);
+
+echo "Bucle terminado!"; */
+
+
+// Bucle For
+// Incremento del 1 al 10 (ascendente)
+/* for ($i=1; $i<=10; $i++) {
+    echo "<p>El valor de la variable 'i' es #" .$i ."</p>";
+} */
+// Decremento del 10 al 1 (descendente)
+/* for ($i=10; $i>0; $i--) {
+    echo "<p>El valor de la variable 'i' es #" .$i ."</p>";
+} */
+// Incremento del 1 al 10 en 2 posiciones
+/* for ($i=0; $i<=10; $i+=2) {
+    echo "<p>El valor de la variable 'i' es #" .$i ."</p>";
+} */
+
 ?>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
